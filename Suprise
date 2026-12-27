@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Didi ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Georgia, serif;
+    background: linear-gradient(
+        135deg,
+        #ffe4ef,
+        #ffc1d9,
+        #ffdfeb,
+        #fff0f5
+    );
+    color: #8b3159;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Floating decorations */
+
+.decoration {
+    position: fixed;
+    font-size: 25px;
+    animation: float 6s infinite ease-in-out;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.d1 { top: 10%; left: 8%; }
+.d2 { top: 20%; right: 10%; animation-delay: 1s; }
+.d3 { top: 60%; left: 5%; animation-delay: 2s; }
+.d4 { top: 75%; right: 8%; animation-delay: 3s; }
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+    50% {
+        transform: translateY(-20px) rotate(15deg);
+    }
+}
+
+/* Main card */
+
+.container {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 35px 22px;
+    background: rgba(255,255,255,0.65);
+    border: 2px solid white;
+    border-radius: 28px;
+    box-shadow: 0 10px 35px rgba(185,75,120,0.2);
+    backdrop-filter: blur(10px);
+}
+
+.small-title {
+    font-size: 16px;
+    letter-spacing: 4px;
+    color: #c45c86;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 55px);
+    color: #d64d83;
+    margin-bottom: 15px;
+    text-shadow: 2px 3px 5px #f8b8d0;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Family photo */
+
+.photo-frame {
+    width: 90%;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 10px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(180,70,110,0.2);
+    transform: rotate(-2deg);
+}
+
+.photo-frame img {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.photo-caption {
+    margin-top: 12px;
+    font-size: 16px;
+    color: #bc5980;
+}
+
+/* Birthday letter */
+
+.letter {
+    margin: 30px 5px;
+    padding: 25px 20px;
+    background: #fff1f6;
+    border-radius: 20px;
+    border: 1px dashed #e99ab8;
+    line-height: 1.9;
+    font-size: 16px;
+    text-align: left;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #d64d83;
+    margin-bottom: 15px;
+}
+
+/* Surprise buttons */
+
+button {
+    border: none;
+    padding: 14px 24px;
+    margin: 10px 5px;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#ed77a5,#d94c83);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(190,60,110,0.2);
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.surprise {
+    display: none;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff0f5;
+    border-radius: 18px;
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 30px;
+    color: #bb6485;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Decorations -->
+
+<div class="decoration d1">🌸</div>
+<div class="decoration d2">🦋</div>
+<div class="decoration d3">💗</div>
+<div class="decoration d4">🌷</div>
+
+<div class="container">
+
+    <div class="small-title">
+        A SPECIAL DAY FOR SOMEONE SPECIAL
+    </div>
+
+    <h1>Happy Birthday, Didi! ❤️</h1>
+
+    <p class="subtitle">
+        Today is all about celebrating you.
+    </p>
+
+    <!-- YOUR FAMILY PHOTO -->
+
+    <div class="photo-frame">
+
+        <img
+            src="IMG-20261116-WA0003.jpg"
+            alt="Our beautiful family memory"
+        >
+
+        <div class="photo-caption">
+            A memory to treasure forever 💕
+        </div>
+
+    </div>
+
+    <!-- BIRTHDAY LETTER -->
+
+    <div class="letter">
+
+        <h2>Dear Didi 🌷</h2>
+
+        <p>
+            On your special day, I just want to say how
+            grateful I am to have you in my life.
+        </p>
+
+        <p>
+            You are an important part of our family,
+            and I hope your life is always filled with
+            happiness, love, success and beautiful memories.
+        </p>
+
+        <p>
+            May every new day bring you something
+            wonderful. Keep smiling and keep shining.
+        </p>
+
+        <p style="text-align:center; margin-top:20px;">
+            With lots of love ❤️
+        </p>
+
+    </div>
+
+    <!-- FIRST SURPRISE -->
+
+    <button onclick="showSurprise()">
+        Open Your Surprise 🎁
+    </button>
+
+    <div class="surprise" id="surprise">
+
+        <h2>🌸 A Little Wish For You 🌸</h2>
+
+        <p>
+            May your dreams come true, your smile never fade,
+            and your life always bloom like beautiful flowers.
+        </p>
+
+        <p>Happy Birthday Once Again! 💗</p>
+
+    </div>
+
+    <!-- SECOND SURPRISE -->
+
+    <button onclick="showSecond()">
+        One More Surprise 💝
+    </button>
+
+    <div class="surprise" id="second">
+
+        <h2>Forever Special ❤️</h2>
+
+        <p>
+            No matter how much time passes,
+            the memories we share will always be special.
+            Lots of love, Didi!
+        </p>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer>
+        Made with love ❤️ Just for Didi
+        <br><br>
+        🌸 May your world always be beautiful 🌸
+    </footer>
+
+</div>
+
+<script>
+
+function showSurprise() {
+    const box = document.getElementById("surprise");
+
+    box.style.display =
+        box.style.display === "block" ? "none" : "block";
+}
+
+function showSecond() {
+    const box = document.getElementById("second");
+
+    box.style.display =
+        box.style.display === "block" ? "none" : "block";
+}
+
+</script>
+
+</body>
+</html>
